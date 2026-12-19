@@ -15,9 +15,9 @@ Base: vanilla oleoresin 1.6 g, patchouli oil 0.7 g, cedarwood oil 0.6 g
 Carrier: perfumer's alcohol (96% ethanol) 24.6 g. Total 30.0 g.
 1. Weigh each fragrance material (0.1 g scale) into a clean glass bottle; warm vanilla/coffee jars in hand-hot water if thick.
 2. Add alcohol, cap, shake 1 minute until dissolved.
-3. Macerate/cure 3 weeks in a cool dark cupboard; shake gently every few days. Rest 2 more days, then filter if cloudy into a spray bottle.
+3. Macerate 3 weeks in a cool dark cupboard; shake gently every few days. Rest 2 days, filter if cloudy, then bottle.
 4. Label with name and date. Spray lightly; coffee-vanilla leads, white flowers soften, patchouli-cedar lasts.
-Safety: patch-test 1 spray on inner elbow, wait 24 h; stop if red/itchy. Keep from eyes, broken skin, children and flames; do not drink. Check supplier skin-use limits first."""
+Safety: patch-test 1 spray on inner elbow, wait 24 h; stop if red/itchy. Keep from eyes, broken skin, kids and flames; never drink. Check supplier skin-use limits first."""
 
 
 def main() -> None:
